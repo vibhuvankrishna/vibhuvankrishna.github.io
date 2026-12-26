@@ -8,7 +8,7 @@ Live: **https://vibhuvankrishna.github.io**
 
 | File | Lens |
 |------|------|
-| [`Vibhuvan_Krishna_Quant_Researcher_OnePage_A7FA1B8D.pdf`](Vibhuvan_Krishna_Quant_Researcher_OnePage_A7FA1B8D.pdf) | Quant research / alpha / regimes |
+| [`Vibhuvan_Krishna_Quant_Researcher_OnePage_29460F93.pdf`](Vibhuvan_Krishna_Quant_Researcher_OnePage_29460F93.pdf) | Quant research / alpha / regimes |
 | [`Quant_Developer_Resume.pdf`](Quant_Developer_Resume.pdf) | Quant systems / pipelines / OMS |
 
 ## Local preview
